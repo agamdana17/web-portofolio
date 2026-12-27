@@ -1,0 +1,107 @@
+{
+  "home": "Home",
+  "skills": "Skills",
+  "work": "Work",
+  "services": "Services",
+  "contact": "Contact Me",
+
+  "heroSection": {
+    "Hi! I'm": "Hi! I'm",
+    "experience": "ISO 9001:2015 Administration / Quality Management System (QMS) Administration | Junior Web Developer",
+    "mywork": "My Work"
+  },
+
+  "skillsSection": {
+    "myexpertise": "MY EXPERTISE",
+    "skill": "Skill &",
+    "technologies": "Technologies",
+    "tools": "Tools",
+    "others": "Others"
+  },
+
+  "workSection": {
+    "myportofolio": "My Portofolio",
+    "heading": "Featured",
+    "highlight": "Projects",
+    "projects": {
+      "title1": "E-Commerce Website Application",
+      "desc1": "A website used for buying birdcages online via the internet, which features a product catalog, a shopping cart, and a digital payment system.",
+
+      "title2": "Face Recognition Attendance Website Application",
+      "desc2": "An attendance app that uses facial recognition as its primary component for tracking attendance. The app’s key features include clock-in and clock-out functions, automatic payroll calculations based on employee attendance data, and overtime pay calculations based on total overtime hours and attendance bonuses.",
+
+      "title3": "Portofolio Website",
+      "desc3": "A website featuring my portfolio",
+
+      "comingsoon": "Coming Soon.."
+    }
+  },
+
+  "servicesSection": {
+      "whatido":"WHAT I DO",
+      "heading": "My",
+      "highlight": "Services",
+      "subheading": "My dedication is to deliver the best results",
+      "services": {
+        "webDeveloper": {
+          "desc": "Developing responsive, functional, and optimized websites using modern technologies. Focused on building high-performance websites with attractive designs, seamless user experiences, and robust security measures to protect data and prevent unauthorized access."
+        },
+        "uiuxDesigner": {
+          "desc": "Designing intuitive, visually appealing, and user-friendly interfaces and experiences. Focused on balancing aesthetics, navigation, and user needs."
+        },
+        "mobileDeveloper": {
+          "desc": "Developing responsive and functional mobile applications to support various user needs. Focused on usability, application stability, and feature efficiency."
+        },
+        "databaseEngineer": {
+          "desc": "Designing, managing, and optimizing databases to ensure data is structured, secure, and accessible. Focused on data integrity, query efficiency, and system reliability."
+        },
+        "ecommerceDeveloper": {
+          "desc": "Developing e-commerce platforms to support online sales activities, including product catalogs, shopping carts, order management, and digital payment integration."
+        },
+        "qms": {
+          "title": "Quality Management System (QMS)",
+          "desc": "Assisting with the preparation, management, and evaluation of quality management system documentation based on ISO 9001:2015 principles. Focused on document control, process monitoring, and continuous improvement."
+        }
+      }
+    },
+
+    "contactSection": {
+    "let'sconnect": "LET'S CONNECT",
+    "heading": "Contact",
+    "highlight": "Me",
+    "contactinfo": "Contact Information",
+    "contact": {
+      "phone": "Phone",
+      "location": "Loaction"
+    },
+    "email": {
+      "smam": "Send Me a Message",
+      "yourname": "Your Name",
+      "enteryourname": "Enter your name",
+      "youremail": "Your Email",
+      "enteryouremail": "Enter your email",
+      "yourmessage": "Your Message",
+      "dyp": "Describe your project...",
+      "sendmessage": "Send Message",
+      "sending": "Sending...",
+      "info": "Your information will only be used to respond to your message.",
+      "validation": {
+        "name": "The name must consist of 3–50 characters.",
+        "email": "Please enter a valid email address.",
+        "message": "Pesan harus terdiri dari 10–1000 karakter."
+      },
+      "success": "Your message was sent successfully! I'll get back to you shortly.",
+      "errors": {
+        "sendFailed": "The message could not be sent. Please try again.",
+        "tooManyRequests": "Too many requests. Please try again in a few moments.",
+        "network": "A network error has occurred. Please check your Internet connection."
+      }
+      
+    }
+  },
+
+  "footer": {
+    "madewith": "Made with",
+    "usingreacttailwind": "Using React and Tailwind CSS"
+  }
+}

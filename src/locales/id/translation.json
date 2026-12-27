@@ -1,0 +1,107 @@
+{
+  "home": "Beranda",
+  "skills": "Keahlian",
+  "work": "Proyek",
+  "services": "Layanan",
+  "contact": "Hubungi Saya",
+  "Hi! I'm": "Halo! Saya",
+
+  "heroSection": {
+    "Hi! I'm": "Halo! Saya",
+    "experience": "ISO 9001:2015 Administrasi / Administrasi Sistem Manajemen Mutu (SMM) | Junior Web Developer",
+    "mywork": "Proyek Saya"
+  },
+
+  "skillsSection": {
+    "myexpertise": "KEAHLIAN SAYA",
+    "skill": "Keahlian &",
+    "technologies": "Teknologi",
+    "tools": "Alat",
+    "others": "Lainnya"
+  },
+
+  "workSection": {
+    "myportofolio": "Portofolio Saya",
+    "heading": "Proyek",
+    "highlight": "Unggulan",
+    "projects": {
+      "title1": "Aplikasi Website E-Commerce",
+      "desc1": "Website yang digunakan untuk melakukan pembelian sangkar burung secara online melalui internet, dilengkapi dengan katalog produk, keranjang belanja, dan sistem pembayaran digital.",
+
+      "title2": "Aplikasi Website Presensi Berbasis Pengenalan Wajah",
+      "desc2": "Sebuah aplikasi kehadiran yang menggunakan pengenalan wajah sebagai komponen utamanya untuk melacak kehadiran. Fitur-fitur utama aplikasi ini meliputi fungsi check-in dan check-out, perhitungan gaji otomatis berdasarkan data kehadiran karyawan, serta perhitungan upah lembur berdasarkan total jam lembur dan bonus kehadiran.",
+
+      "title3": "Website Portofolio ",
+      "desc3": "Sebuah situs web yang menampilkan portofolio saya",
+
+      "comingsoon": "Segera Hadir..."
+    }
+  },
+
+  "servicesSection": {
+    "whatido": "APA YANG SAYA KERJAKAN",
+    "heading": "Layanan",
+    "highlight": "Saya",
+    "subheading": "Komitmen saya adalah memberikan hasil terbaik",
+    "services": {
+      "webDeveloper": {
+        "desc": "Mengembangkan website yang responsif, fungsional, dan optimal dengan teknologi modern. Berfokus pada pembuatan website berperforma tinggi, memiliki tampilan menarik, pengalaman pengguna yang nyaman, serta dilengkapi sistem keamanan yang kuat untuk melindungi data dan mencegah akses tidak sah."
+      },
+      "uiuxDesigner": {
+        "desc": "Merancang antarmuka dan pengalaman pengguna yang intuitif, menarik, serta mudah digunakan. Mengutamakan keseimbangan antara estetika, kemudahan navigasi, dan kebutuhan pengguna."
+      },
+      "mobileDeveloper": {
+        "desc": "Mengembangkan aplikasi mobile yang responsif dan fungsional untuk mendukung berbagai kebutuhan pengguna. Berfokus pada kemudahan penggunaan, stabilitas aplikasi, dan efisiensi fitur."
+      },
+      "databaseEngineer": {
+        "desc": "Merancang, mengelola, dan mengoptimalkan database untuk memastikan data tersimpan secara terstruktur, aman, dan mudah diakses. Berfokus pada integritas data, efisiensi query, serta keandalan sistem."
+      },
+      "ecommerceDeveloper": {
+        "desc": "Mengembangkan platform e-commerce untuk mendukung aktivitas penjualan secara online, mulai dari katalog produk, keranjang belanja, pengelolaan pesanan, hingga integrasi pembayaran digital."
+      },
+      "qms": {
+        "title": "Sistem Manajemen Mutu (MMS)",
+        "desc": "Membantu penyusunan, pengelolaan, dan evaluasi dokumentasi sistem manajemen mutu berdasarkan prinsip ISO 9001:2015. Berfokus pada pengendalian dokumen, pemantauan proses, serta peningkatan efektivitas sistem manajemen mutu."
+      }
+    }
+  },
+
+  "contactSection": {
+    "let'sconnect": "MARI TERHUBUNG DENGAN SAYA",
+    "heading": "Hubungi",
+    "highlight": "Saya",
+    "contactinfo": "Informasi Kontak",
+    "contact": {
+      "phone": "No. Telepon",
+      "location": "Lokasi"
+    },
+    "email": {
+      "smam": "Kirimkan Saya Sebuah Pesan",
+      "yourname": "Nama Anda",
+      "enteryourname": "Masukkan nama anda",
+      "youremail": "Email Anda",
+      "enteryouremail": "Masukkan email anda",
+      "yourmessage": "Pesan Anda",
+      "dyp": "Jelaskan projek anda...",
+      "sendmessage": "Kirim Pesan",
+      "sending": "Mengirim...",
+      "info": "Informasi anda hanya akan digunakan untuk menanggapi pesan Anda.",
+      "validation": {
+        "name": "Nama harus terdiri dari 3–50 karakter.",
+        "email": "Silahkan masukkan alamat email yang valid.",
+        "message": "The message must be between 10-1,000 characters long."
+      },
+      "success": "Pesan Anda berhasil terkirim! Saya akan segera menghubungi Anda.",
+      "errors": {
+        "sendFailed": "Pesan gagal dikirim. Silahkan coba kembali.",
+        "tooManyRequests": "Terlalu banyak permintaan. Silahkan coba beberapa saat lagi.",
+        "network": "Terjadi kesalahan jaringan. Periksa koneksi internet Anda."
+      }
+    }
+  },
+
+  "footer": {
+    "madewith": "Dibuat dengan ",
+    "usingreacttailwind": "Menggunakan React dan Tailwind CSS"
+  }
+}
